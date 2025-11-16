@@ -1,0 +1,3 @@
+Kebutuhan layanan jasa yang cepat, fleksibel, dan beragam semakin meningkat, terutama di kalangan mahasiswa, pekerja muda, dan masyarakat urban. Banyak pekerjaan kecil namun penting yang tidak ditangani oleh layanan konvensional seperti mengangkat galon, membantu pindahan kecil, titip beli, mencari kucing hilang, menemani blind date, hingga jasa khusus seperti intel pasangan.
+
+HelpMe! hadir sebagai platform berbasis web yang memungkinkan pengguna memesan atau menawarkan jasa apa saja sesuai kebutuhan. Platform ini mempertemukan requester dan provider melalui fitur posting jasa, penerimaan job, chat, rating, serta sistem pencarian yang mudah.
